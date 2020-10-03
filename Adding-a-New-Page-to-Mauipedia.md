@@ -10,7 +10,7 @@ _(Action point to add some screenshots and code snippets)_
 
 If there are no merge conflicts, then submit the pull request and we will get back to you about it soon! We will let you know if there are any problems and offer suggestions, or we will accept it and it will be live on Mauipedia!
 
-## Page Content
+## Page Content Guide
 
 ## Adding the page to lists and categories
 
