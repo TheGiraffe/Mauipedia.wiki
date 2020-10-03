@@ -10,10 +10,11 @@ For contributors from Maui, even if you are planning on creating or updating the
 Other wonderful ways to support this project include tweeting about it, liking us on Facebook, and considering making a donation to help us continue to run this project. Mahalo nui loa for your support! 🌺 
 _(Action point to sophia to create a twitter and facebook sometime soon, as well as a platform for donations)_
 
-## Updating a page: under the "Issues" section of the Mauipedia repository that states what new page you'd like to create so that we know that you're updating page. Include the name of the page you are updating in the issue title.
+## Updating a page: 
+
+Please open an issue labelled ![](https://img.shields.io/badge/-update%20mauipedia%20page-%23b2f9a2) under the "Issues" section of the Mauipedia repository that states what new page you'd like to create so that we know that you're updating page. Include the name of the page you are updating in the issue title.
 
 Once given the go-ahead by the admins (best practice, to help ensure your contribution will be accepted):
-Please open an issue labelled ![](https://img.shields.io/badge/-update%20mauipedia%20page-%23b2f9a2)
 
 Make sure to fork the main Mauipedia repository, clone the fork to your computer, then open the page's HTML file and add your updates. Then add, commit, and push it to your forked repository. (Note: If you've contributed to Mauipedia in the past and already have a forked repository, then make sure to [sync it](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) with the upstream Mauipedia repository).
 
