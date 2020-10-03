@@ -1,3 +1,4 @@
+## General Workflow
 Please open an issue labelled ![](https://img.shields.io/badge/-new%20mauipedia%20page-%23bfdadc) under the "Issues" section of the Mauipedia repository that states what new page you'd like to create so that we know that you're making a new page. Include the name of the new page in the issue title.
 
 Once given the go-ahead by the admins (best practice, to help ensure your contribution will be accepted):
@@ -9,10 +10,10 @@ _(Action point to add some screenshots and code snippets)_
 
 If there are no merge conflicts, then submit the pull request and we will get back to you about it soon! We will let you know if there are any problems and offer suggestions, or we will accept it and it will be live on Mauipedia!
 
-# Page Content
+## Page Content
 
-# Adding the page to lists and categories
+## Adding the page to lists and categories
 
-# Best Practices
+## Best Practices
 
-# Troubleshooting
+## Troubleshooting
